@@ -1,0 +1,6 @@
+__pycache__/
+.pytest_cache/
+.env
+CLAUDE.local.md
+.claude/settings.local.json
+.claude/instructions-loaded.log
